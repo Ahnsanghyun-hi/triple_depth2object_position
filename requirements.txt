@@ -1,0 +1,25 @@
+# Core dependencies
+numpy>=1.19.0
+scipy>=1.7.0
+pyyaml>=5.4
+
+# OpenCV with ArUco support
+opencv-contrib-python==4.7.0.72
+
+# Deep Learning
+torch>=1.13.0
+torchvision>=0.14.0
+transformers>=4.25.0
+
+# Image processing
+Pillow>=9.0.0
+matplotlib>=3.3.0
+
+# ROS2 Python packages (installed via apt)
+# ros-humble-rclpy
+# ros-humble-cv-bridge
+# ros-humble-message-filters
+
+# Additional utilities
+pyrealsense2>=2.50.0
+open3d>=0.15.0  # For advanced point cloud processing

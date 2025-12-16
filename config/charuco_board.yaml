@@ -1,0 +1,46 @@
+# ChArUco Board Configuration
+charuco_board:
+  # Board dimensions
+  squares_x: 4          # Number of squares in X direction
+  squares_y: 6          # Number of squares in Y direction
+  square_length: 0.046  # Square size in meters (46mm)
+  marker_length: 0.035  # ArUco marker size in meters (35mm)
+  
+  # ArUco dictionary
+  dictionary: DICT_4X4_50  # ArUco dictionary type
+  
+  # Board physical position in base frame (must be measured accurately)
+  # This is the position of the board's origin (top-left corner)
+  board_pose_in_base:
+    position:
+      x: 0.5    # meters from base_link origin
+      y: 0.0    # meters from base_link origin  
+      z: 0.0    # meters from base_link origin
+    orientation:
+      roll: 0.0   # degrees
+      pitch: 0.0  # degrees
+      yaw: 0.0    # degrees
+      
+# Stereo Calibration Parameters
+stereo_calibration:
+  min_frame_pairs: 50      # Minimum number of frame pairs for calibration
+  max_frame_pairs: 200     # Maximum number of frame pairs to collect
+  max_rms_error: 1.0       # Maximum acceptable RMS reprojection error (pixels)
+  
+# Base Calibration Parameters  
+base_calibration:
+  num_frames_average: 30   # Number of frames to average for robust PnP estimation
+  outlier_threshold: 0.02  # Threshold for outlier rejection (meters)
+  
+# Data Collection Settings
+data_collection:
+  calibration_dir: "/home/orin/ros2_ws/calibration_data"
+  save_images: false       # Whether to save captured images during calibration
+  image_format: "png"      # Image format if saving
+  
+# Visualization Settings
+visualization:
+  show_axes: true          # Show coordinate axes on detected board
+  axes_length: 0.1         # Length of coordinate axes (meters)
+  show_corners: true       # Show detected ChArUco corners
+  detection_color: [0, 255, 0]  # BGR color for detection visualization

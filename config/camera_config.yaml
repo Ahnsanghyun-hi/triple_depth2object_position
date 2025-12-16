@@ -1,0 +1,21 @@
+cameras:
+  left:
+    serial_no: "419622073822"  # 실제 시리얼 번호로 변경
+    name: "camera_left"
+    position_estimate: [0.71, 0.62, 0.41]  # 대략적인 초기 위치 (m)
+    
+  right:
+    serial_no: "033422072712"  # 실제 시리얼 번호로 변경
+    name: "camera_right"
+    position_estimate: [0.65, -0.57, 0.42]  # 대략적인 초기 위치 (m)
+
+realsense_config:
+  color_width: 848
+  color_height: 480
+  color_fps: 30.0
+  depth_width: 848
+  depth_height: 480
+  depth_fps: 30.0
+  enable_pointcloud: true
+  align_depth: true
+  

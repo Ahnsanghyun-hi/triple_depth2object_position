@@ -1,0 +1,28 @@
+object_detection_3d:
+  ros__parameters:
+    # GroundingDINO model parameters
+    model_config_path: ""
+    model_checkpoint_path: ""
+    box_threshold: 0.35
+    text_threshold: 0.25
+    max_detections: 20
+    nms_threshold: 0.5
+
+    # 3D coordinate estimation parameters
+    min_depth: 0.1
+    max_depth: 3.0
+    sampling_method: "centroid"
+    outlier_removal: true
+    min_points: 10
+    confidence_weighting: true
+    position_tolerance: 0.2
+
+    # Visualization parameters
+    marker_duration: 30.0
+    marker_scale: 0.1
+    text_scale: 0.1
+    confidence_threshold: 0.5
+
+    # Synchronization parameters
+    queue_size: 10
+    slop: 0.1
